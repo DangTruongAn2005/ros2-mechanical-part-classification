@@ -3,7 +3,7 @@
 A ROS 2 + Gazebo Classic simulation of an automated sorting cell. A camera above a conveyor belt sends images to a YOLO26n detector that classifies each part (gear, copper/bronze nut, steel nut). A robot arm then picks the parts and places them into one bin per class.
 
 
-<!-- Add a demo video link here: [Watch the demo](https://youtu.be/lYwEfVD92T8?si=xsShI8jPikA2Eeau) -->
+https://youtu.be/lYwEfVD92T8?si=xsShI8jPikA2Eeau
 
 ## Overview
 
