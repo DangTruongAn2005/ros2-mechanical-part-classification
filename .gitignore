@@ -1,0 +1,11 @@
+build/
+install/
+log/
+__pycache__/
+*.pyc
+*.pt
+*.onnx
+*.zip
+.vscode/
+.venv-ai/
+.backup_*/

@@ -1,0 +1,6 @@
+Robot geometry and meshes derive from ROBOTIS OpenManipulator-X,
+https://github.com/ROBOTIS-GIT/open_manipulator, under Apache-2.0.
+The original model has four rotary joints and a gripper.
+Modified for standalone manual simulation: colors, Gazebo position control,
+feedback and disabled link gravity. Conveyor workcell geometry is locally
+created; IFRA-Cranfield/IFRA_ConveyorBelt was consulted as a reference.
