@@ -147,16 +147,10 @@ Metrics on the validation set after 100 epochs:
 | Precision | 0.999 |
 | Recall | 0.997 |
 
-Test set (10%): [add results here after evaluating on the test split]
 
-| mAP50-95 | mAP50 |
-|---|---|
-| ![mAP50-95](docs/metrics_mAP50-95.png) | ![mAP50](docs/metrics_mAP50.png) |
-| ![Precision](docs/metrics_precision.png) | ![Recall](docs/metrics_recall.png) |
+Confusion matrix on the validation set (confidence threshold 0.25). Confusion between classes is very low, and the remaining errors are mostly false detections on the background
 
-Confusion matrix on the validation set (confidence threshold 0.25). Confusion between classes is very low, and the remaining errors are mostly false detections on the background:
 
-![Confusion matrix](docs/confusion_matrix.png)
 
 ### Limitations
 
